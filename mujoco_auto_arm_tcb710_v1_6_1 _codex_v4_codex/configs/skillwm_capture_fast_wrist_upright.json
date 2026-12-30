@@ -1,0 +1,22 @@
+{
+  "simulation": {
+    "gui": false,
+    "video": true,
+    "camera_width": 640,
+    "camera_height": 480,
+    "terminal_hold_frames": 0,
+    "max_control_steps": 3500,
+    "max_wall_seconds": 600.0,
+    "playback_rate": 0.0,
+    "robot": "TCB710",
+    "wrist_camera_profile": "gripper_upright"
+  },
+  "recording": {
+    "mode": "hdf5",
+    "save_skill_metadata": true,
+    "save_physics_states": true
+  },
+  "motion": {
+    "grasp_speed_profile": "adaptive"
+  }
+}

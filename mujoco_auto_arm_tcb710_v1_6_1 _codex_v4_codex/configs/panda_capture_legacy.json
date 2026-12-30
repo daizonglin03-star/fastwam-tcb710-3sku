@@ -1,0 +1,25 @@
+{
+  "simulation": {
+    "gui": false,
+    "video": true,
+    "camera_width": 640,
+    "camera_height": 480,
+    "terminal_hold_frames": 0,
+    "max_control_steps": 3500,
+    "max_wall_seconds": 600.0,
+    "playback_rate": 0.0,
+    "robot": "Panda"
+  },
+  "recording": {
+    "mode": "episode",
+    "h265_crf": 26,
+    "h265_preset": "veryfast",
+    "include_full_video": true,
+    "key_skills": [],
+    "lossless_stride_steps": 5,
+    "lossless_include_last": true,
+    "save_skill_metadata": false,
+    "png_compression": 3,
+    "save_physics_states": true
+  }
+}

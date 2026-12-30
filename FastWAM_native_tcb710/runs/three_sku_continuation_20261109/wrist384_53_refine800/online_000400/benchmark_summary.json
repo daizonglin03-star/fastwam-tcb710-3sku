@@ -1,0 +1,1247 @@
+{
+  "trials_planned": 18,
+  "trials": 18,
+  "successes": 17,
+  "collisions": 0,
+  "wrong_pickups": 0,
+  "by_sku": {
+    "wtnmc_box": {
+      "trials": 6,
+      "successes": 6
+    },
+    "wznnhz_box": {
+      "trials": 6,
+      "successes": 6
+    },
+    "ylcnn_box": {
+      "trials": 6,
+      "successes": 5
+    }
+  },
+  "results": [
+    {
+      "status": "success",
+      "target_sku": "wtnmc_box",
+      "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "source_xy": [
+        0.106246,
+        -0.206056
+      ],
+      "seed": 20261106080,
+      "layout_fingerprint": "4dc791fb5a52c19c01967fe9b0689efae415c2ec5ca399d3d906c07220aa57d4",
+      "executed_steps": 421,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13813443559346206,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0000_wtnmc_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "98f9d44951922cb56bd0c2983e8743a67c1963329e13b980405ad81870baba7b",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0000_wtnmc_box/rollout_dual_camera.mp4",
+      "video_frames": 422,
+      "elapsed_wall_s": 13.380657139001414,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "99eeacec6150fd1a973d923b6a8a13b7fae41dbc12366408ae5080ac0e9e1078"
+    },
+    {
+      "status": "success",
+      "target_sku": "wznnhz_box",
+      "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "source_xy": [
+        0.175376,
+        -0.325992
+      ],
+      "seed": 20261106080,
+      "layout_fingerprint": "4dc791fb5a52c19c01967fe9b0689efae415c2ec5ca399d3d906c07220aa57d4",
+      "executed_steps": 566,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13498929209827848,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0001_wznnhz_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "98f9d44951922cb56bd0c2983e8743a67c1963329e13b980405ad81870baba7b",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0001_wznnhz_box/rollout_dual_camera.mp4",
+      "video_frames": 567,
+      "elapsed_wall_s": 16.760143069026526,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "9551487d5a67f96b6a7ef615cd2f449972dea396bb800b57b08a765292b5d3e3"
+    },
+    {
+      "status": "success",
+      "target_sku": "ylcnn_box",
+      "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "source_xy": [
+        0.229883,
+        -0.214349
+      ],
+      "seed": 20261106080,
+      "layout_fingerprint": "4dc791fb5a52c19c01967fe9b0689efae415c2ec5ca399d3d906c07220aa57d4",
+      "executed_steps": 719,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13599411502023118,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0002_ylcnn_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "98f9d44951922cb56bd0c2983e8743a67c1963329e13b980405ad81870baba7b",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0002_ylcnn_box/rollout_dual_camera.mp4",
+      "video_frames": 720,
+      "elapsed_wall_s": 20.878704403003212,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "6fd1b1544fddc240123d60d3ada0a486c015d9129d1ee5f65e216ebe9cc7c720"
+    },
+    {
+      "status": "success",
+      "target_sku": "wtnmc_box",
+      "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "source_xy": [
+        0.244393,
+        -0.22149
+      ],
+      "seed": 20261106081,
+      "layout_fingerprint": "2b70f25b6364dd3b533642680ca8f320e94809260c89bc9d340ece0287383890",
+      "executed_steps": 408,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.14300501362958717,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0003_wtnmc_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "b33def696e0db22039191f67ea9bbb68cc10b7a14608e72b3f9f7fe4ef722374",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0003_wtnmc_box/rollout_dual_camera.mp4",
+      "video_frames": 409,
+      "elapsed_wall_s": 12.374754299002234,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "c97d88dadc4a5445bf9109e8170d35da9bb8abdb778616dc8adf4311c7d3c970"
+    },
+    {
+      "status": "success",
+      "target_sku": "wznnhz_box",
+      "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "source_xy": [
+        0.16058,
+        -0.321305
+      ],
+      "seed": 20261106081,
+      "layout_fingerprint": "2b70f25b6364dd3b533642680ca8f320e94809260c89bc9d340ece0287383890",
+      "executed_steps": 543,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13763636709456062,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0004_wznnhz_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "b33def696e0db22039191f67ea9bbb68cc10b7a14608e72b3f9f7fe4ef722374",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0004_wznnhz_box/rollout_dual_camera.mp4",
+      "video_frames": 544,
+      "elapsed_wall_s": 16.088531374989543,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "ce8432dff9f368b703847aaa3fd5413a813572107940e25fffc51b52c953ce51"
+    },
+    {
+      "status": "success",
+      "target_sku": "ylcnn_box",
+      "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "source_xy": [
+        0.107598,
+        -0.212332
+      ],
+      "seed": 20261106081,
+      "layout_fingerprint": "2b70f25b6364dd3b533642680ca8f320e94809260c89bc9d340ece0287383890",
+      "executed_steps": 495,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.1403752005200496,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0005_ylcnn_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "b33def696e0db22039191f67ea9bbb68cc10b7a14608e72b3f9f7fe4ef722374",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0005_ylcnn_box/rollout_dual_camera.mp4",
+      "video_frames": 496,
+      "elapsed_wall_s": 14.677328346006107,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "6a2bb9c599b002f2425d977ad121be0eed98d1ea21456d37dbb5475e5518d55c"
+    },
+    {
+      "status": "success",
+      "target_sku": "wtnmc_box",
+      "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "source_xy": [
+        0.161138,
+        -0.335292
+      ],
+      "seed": 20261106082,
+      "layout_fingerprint": "cb303c4808c4a23eaea80f4a079a34685f77476be065169747ae01ceab96e9b7",
+      "executed_steps": 533,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13737755646009175,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0006_wtnmc_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "14bd17d1747749583a8b151b408371b20d753c8243c23301e1433f342e1f73cf",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0006_wtnmc_box/rollout_dual_camera.mp4",
+      "video_frames": 534,
+      "elapsed_wall_s": 15.870466164022218,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "75eeaa2d9da70f7d0fa27b756f9cb3bbc83ba9729841a2ce6ed7255cce4ee4f4"
+    },
+    {
+      "status": "success",
+      "target_sku": "wznnhz_box",
+      "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "source_xy": [
+        0.233279,
+        -0.21096
+      ],
+      "seed": 20261106082,
+      "layout_fingerprint": "cb303c4808c4a23eaea80f4a079a34685f77476be065169747ae01ceab96e9b7",
+      "executed_steps": 625,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.14518271032831798,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0007_wznnhz_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "14bd17d1747749583a8b151b408371b20d753c8243c23301e1433f342e1f73cf",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0007_wznnhz_box/rollout_dual_camera.mp4",
+      "video_frames": 626,
+      "elapsed_wall_s": 18.42192747903755,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "452f1ef91f6f2e9b59964add7cabec6df5c136852c6c1ec61f4bae9f0904465d"
+    },
+    {
+      "status": "success",
+      "target_sku": "ylcnn_box",
+      "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "source_xy": [
+        0.109979,
+        -0.206256
+      ],
+      "seed": 20261106082,
+      "layout_fingerprint": "cb303c4808c4a23eaea80f4a079a34685f77476be065169747ae01ceab96e9b7",
+      "executed_steps": 446,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.1384602208283422,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0008_ylcnn_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "14bd17d1747749583a8b151b408371b20d753c8243c23301e1433f342e1f73cf",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0008_ylcnn_box/rollout_dual_camera.mp4",
+      "video_frames": 447,
+      "elapsed_wall_s": 13.283390099008102,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "31d77dc64d7d79a533abbc226a44bd6f5e32bd686439de596660d2b689787fcc"
+    },
+    {
+      "status": "success",
+      "target_sku": "wtnmc_box",
+      "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "source_xy": [
+        0.23941,
+        -0.216395
+      ],
+      "seed": 20261106083,
+      "layout_fingerprint": "46c8f0492cde800d6bcfb842ec2ae4848d998c0db6fce7103bf06b4d70e9f4fa",
+      "executed_steps": 418,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13899829815668496,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0009_wtnmc_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "8089dfb5fc5e1bb8b1ddf69ff0184b2cb635f3fff2a3eefd7727e2d5d52ed53e",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0009_wtnmc_box/rollout_dual_camera.mp4",
+      "video_frames": 419,
+      "elapsed_wall_s": 12.694327050994616,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "02e0d6df6d8fdbe405aa74041a2154b492597ddff61f23c96e9f500009b138cf"
+    },
+    {
+      "status": "success",
+      "target_sku": "wznnhz_box",
+      "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "source_xy": [
+        0.110994,
+        -0.220518
+      ],
+      "seed": 20261106083,
+      "layout_fingerprint": "46c8f0492cde800d6bcfb842ec2ae4848d998c0db6fce7103bf06b4d70e9f4fa",
+      "executed_steps": 523,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13923105742243724,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0010_wznnhz_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "8089dfb5fc5e1bb8b1ddf69ff0184b2cb635f3fff2a3eefd7727e2d5d52ed53e",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0010_wznnhz_box/rollout_dual_camera.mp4",
+      "video_frames": 524,
+      "elapsed_wall_s": 15.46852029004367,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "07fa69df0f3b2fa2bc190a42dc14712baa2d2e711b20d4bb32c6379eddda7933"
+    },
+    {
+      "status": "step_limit",
+      "target_sku": "ylcnn_box",
+      "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "source_xy": [
+        0.168514,
+        -0.328707
+      ],
+      "seed": 20261106083,
+      "layout_fingerprint": "46c8f0492cde800d6bcfb842ec2ae4848d998c0db6fce7103bf06b4d70e9f4fa",
+      "executed_steps": 800,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.1302479080827631,
+      "placement_stable_steps": 0,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0011_ylcnn_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "8089dfb5fc5e1bb8b1ddf69ff0184b2cb635f3fff2a3eefd7727e2d5d52ed53e",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": false,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0011_ylcnn_box/rollout_dual_camera.mp4",
+      "video_frames": 801,
+      "elapsed_wall_s": 23.00108395999996,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "a7e7a8cc5d250521529fa104f9b743f53fb09d891c61d8270673a7e488b31568"
+    },
+    {
+      "status": "success",
+      "target_sku": "wtnmc_box",
+      "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "source_xy": [
+        0.095667,
+        -0.210128
+      ],
+      "seed": 20261106084,
+      "layout_fingerprint": "38f84de49fbfe8c78b9dd7b2fdead8bd1ccd56370fb3ef12c188cded9397111e",
+      "executed_steps": 491,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.14328668475043904,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0012_wtnmc_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "227cacd1f34bbd9d4a07b3e1855e55178d6827861a54286539076e9885d4400a",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0012_wtnmc_box/rollout_dual_camera.mp4",
+      "video_frames": 492,
+      "elapsed_wall_s": 14.689809645991772,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "560d9cf07dafbdd7227a339c3601e84f3bc2e4196c679dcfb1fcdbeaa02f5a01"
+    },
+    {
+      "status": "success",
+      "target_sku": "wznnhz_box",
+      "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "source_xy": [
+        0.236756,
+        -0.219681
+      ],
+      "seed": 20261106084,
+      "layout_fingerprint": "38f84de49fbfe8c78b9dd7b2fdead8bd1ccd56370fb3ef12c188cded9397111e",
+      "executed_steps": 550,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13962044068364687,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0013_wznnhz_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "227cacd1f34bbd9d4a07b3e1855e55178d6827861a54286539076e9885d4400a",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0013_wznnhz_box/rollout_dual_camera.mp4",
+      "video_frames": 551,
+      "elapsed_wall_s": 16.284471298975404,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "8fe5c04ea9d07b0435e91518b3b705d23bdbf348742152f40b21933880746abb"
+    },
+    {
+      "status": "success",
+      "target_sku": "ylcnn_box",
+      "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "source_xy": [
+        0.17156,
+        -0.329298
+      ],
+      "seed": 20261106084,
+      "layout_fingerprint": "38f84de49fbfe8c78b9dd7b2fdead8bd1ccd56370fb3ef12c188cded9397111e",
+      "executed_steps": 600,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.13979358500038663,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0014_ylcnn_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "227cacd1f34bbd9d4a07b3e1855e55178d6827861a54286539076e9885d4400a",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0014_ylcnn_box/rollout_dual_camera.mp4",
+      "video_frames": 601,
+      "elapsed_wall_s": 17.585426798963454,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "faa76713db5d6437fc1b40b17a5c43d715d6c2b12f3c585e06df14eccdbfe98d"
+    },
+    {
+      "status": "success",
+      "target_sku": "wtnmc_box",
+      "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+      "source_xy": [
+        0.175681,
+        -0.336056
+      ],
+      "seed": 20261106085,
+      "layout_fingerprint": "098e40d1634246ba83d14161d149f6061337d2c012767b8652e5e49ce0b78ee1",
+      "executed_steps": 510,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.15184173900857845,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0015_wtnmc_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "4d74318d3b1273985fa8e9cdd4fbfd2ee8cace503c7abb4045f7e2e6ac89f67e",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0015_wtnmc_box/rollout_dual_camera.mp4",
+      "video_frames": 511,
+      "elapsed_wall_s": 15.13312529202085,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "8acdcc8c8e9823ef759886ffeab15a844407a8b3c28995f6a3cc7b38cc825e0b"
+    },
+    {
+      "status": "success",
+      "target_sku": "wznnhz_box",
+      "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+      "source_xy": [
+        0.105545,
+        -0.223076
+      ],
+      "seed": 20261106085,
+      "layout_fingerprint": "098e40d1634246ba83d14161d149f6061337d2c012767b8652e5e49ce0b78ee1",
+      "executed_steps": 525,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.1185260881556206,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0016_wznnhz_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "4d74318d3b1273985fa8e9cdd4fbfd2ee8cace503c7abb4045f7e2e6ac89f67e",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0016_wznnhz_box/rollout_dual_camera.mp4",
+      "video_frames": 526,
+      "elapsed_wall_s": 15.481190438964404,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "14ddefa8c14bcdf889e99a80b3981f98ca264f48e64b324099ef8c73b23992ab"
+    },
+    {
+      "status": "success",
+      "target_sku": "ylcnn_box",
+      "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+      "source_xy": [
+        0.231095,
+        -0.206214
+      ],
+      "seed": 20261106085,
+      "layout_fingerprint": "098e40d1634246ba83d14161d149f6061337d2c012767b8652e5e49ce0b78ee1",
+      "executed_steps": 574,
+      "collision": false,
+      "wrong_pickup": false,
+      "observed_grasp": true,
+      "max_object_lift_m": 0.1437078525781934,
+      "placement_stable_steps": 20,
+      "tracking_hold_steps": 0,
+      "model": "original_fastwam_no_extra_modules",
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ],
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "action_space": "world_eef_target_downward_rotvec_v1",
+      "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+      "diffusion_noise": "fresh_seeded_noise_each_replan",
+      "initial_memory": false,
+      "state_history": false,
+      "time_context": false,
+      "auxiliary_network": false,
+      "grip_hold": false,
+      "target_projection": false,
+      "closure_gate": "any_object_proximity_independent_of_prompt",
+      "output": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0017_ylcnn_box",
+      "image_preprocessing": {
+        "external_crop_xyxy": [
+          120,
+          120,
+          360,
+          360
+        ],
+        "size": 224,
+        "source_size": [
+          480,
+          640
+        ],
+        "wrist_crop_xyxy": [
+          128,
+          96,
+          512,
+          480
+        ]
+      },
+      "initial_image_sha256": {
+        "external": "4d74318d3b1273985fa8e9cdd4fbfd2ee8cace503c7abb4045f7e2e6ac89f67e",
+        "wrist": "9baecf0df9bedba74db0824ede375e9f8a88dc0703250998c9893edd27ef2047"
+      },
+      "grasp_and_place_verified": true,
+      "video": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/case_0017_ylcnn_box/rollout_dual_camera.mp4",
+      "video_frames": 575,
+      "elapsed_wall_s": 16.97544226294849,
+      "frame_cache_pruned": true,
+      "frame_cache_manifest_sha256": "393614d963089dc5f329bc78b1d9ef385ab241618fa10c38f14faab7b702468b"
+    }
+  ]
+}

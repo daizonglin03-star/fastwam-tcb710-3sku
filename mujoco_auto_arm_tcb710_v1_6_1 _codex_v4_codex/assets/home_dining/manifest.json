@@ -1,0 +1,103 @@
+{
+  "materials": {
+    "wall_art": {
+      "texture": "textures/wall_art.png"
+    },
+    "teak_burl": {
+      "texture": "textures/teak_burl.png"
+    },
+    "teak": {
+      "texture": "textures/teak.png"
+    },
+    "picture_0": {
+      "texture": "textures/picture_0.png"
+    },
+    "picture_1": {
+      "texture": "textures/picture_1.png"
+    },
+    "plant_0": {
+      "texture": "textures/plant_0.png"
+    },
+    "plant_1": {
+      "texture": "textures/plant_1.png"
+    }
+  },
+  "objects": {
+    "sideboard": {
+      "parts": [
+        {
+          "mesh": "meshes/sideboard_0.obj",
+          "material": "teak_burl",
+          "triangles": 18008
+        },
+        {
+          "mesh": "meshes/sideboard_1.obj",
+          "material": "teak",
+          "triangles": 3786
+        }
+      ],
+      "size_m": [
+        1.35,
+        0.393644,
+        0.637
+      ]
+    },
+    "picture": {
+      "parts": [
+        {
+          "mesh": "meshes/picture_0.obj",
+          "material": "picture_0",
+          "triangles": 2
+        },
+        {
+          "mesh": "meshes/picture_1.obj",
+          "material": "picture_1",
+          "triangles": 2982
+        }
+      ],
+      "size_m": [
+        0.21689216047525406,
+        0.10228872299194336,
+        0.2663925290107727
+      ]
+    },
+    "plant": {
+      "parts": [
+        {
+          "mesh": "meshes/plant_0.obj",
+          "material": "plant_0",
+          "triangles": 8418
+        },
+        {
+          "mesh": "meshes/plant_1.obj",
+          "material": "plant_1",
+          "triangles": 55559
+        }
+      ],
+      "size_m": [
+        1.0002492942246763,
+        0.9378077055293205,
+        1.2
+      ]
+    }
+  },
+  "files": [
+    "meshes/picture_0.obj",
+    "meshes/picture_1.obj",
+    "meshes/plant_0.obj",
+    "meshes/plant_1.obj",
+    "meshes/sideboard_0.obj",
+    "meshes/sideboard_1.obj",
+    "meshes/wall_art.obj",
+    "textures/floor.png",
+    "textures/oak.png",
+    "textures/picture_0.png",
+    "textures/picture_1.png",
+    "textures/plant_0.png",
+    "textures/plant_1.png",
+    "textures/rug.png",
+    "textures/teak.png",
+    "textures/teak_burl.png",
+    "textures/wall_art.png"
+  ]
+}

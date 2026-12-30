@@ -1,0 +1,7 @@
+outputs/
+last_launcher.log
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+live_panel.log

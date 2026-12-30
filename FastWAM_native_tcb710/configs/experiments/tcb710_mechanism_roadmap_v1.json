@@ -1,0 +1,108 @@
+{
+  "schema": "tcb710_mechanism_roadmap_v1",
+  "date": "2026-11-06",
+  "timezone": "Asia/Shanghai",
+  "document": "docs/TCB710_3SKU_MECHANISM_ROADMAP_20261106.md",
+  "run": "runs/three_sku_source_v4_joint_20261106/mechanism_probe_v1",
+  "goal": "three_visible_skus_randomized_independently_select_one_by_real_prompt_and_complete_grasp_and_place",
+  "inputs": [
+    "current_external_rgb",
+    "current_wrist_rgb",
+    "current_measured_state8",
+    "real_prompt"
+  ],
+  "architecture": "existing_original_fastwam_modules_only",
+  "inference": {
+    "horizon": 32,
+    "denoise_steps": 20,
+    "executed_prefix": 16,
+    "flow_accumulator": "float32"
+  },
+  "P0": {
+    "prompt_predictions_per_checkpoint": 72,
+    "checkpoints": [
+      "r21_step1000",
+      "r25_step400"
+    ],
+    "expert_prefix_identifiability_minimum_m": 0.005,
+    "physical_states": 27,
+    "physical_arms": [
+      "expert_labels_via_online_adapter",
+      "independent_mechanical_probe",
+      "r25_autonomous_prediction"
+    ],
+    "physical_steps_per_arm": 192,
+    "minimum_lift_m": 0.04,
+    "sustained_grasp_steps": 20,
+    "new_demonstrations": 0
+  },
+  "P1": {
+    "ordinary_episodes": 18,
+    "closure_continuations": 18,
+    "normalization": "unchanged_R21_R25_training_extrema",
+    "initialization": "r21_step1000",
+    "maximum_updates": 400,
+    "evaluation_updates": [
+      200,
+      400
+    ],
+    "gate": {
+      "seen_training_successes": 18,
+      "per_sku_successes": 6,
+      "collisions": 0,
+      "wrong_pickups": 0
+    },
+    "replicate_with_independent_noise_before_generalization": true,
+    "is_generalization_result": false
+  },
+  "P2": {
+    "maximum_candidates_per_question": 2,
+    "maximum_updates_per_candidate": 400,
+    "single_factors": [
+      "identifiable_paired_recovery_sampling",
+      "aligned_open_to_close_sampling",
+      "one_pre_final_video_cross_attention_block"
+    ],
+    "endpoint_objective_extension_is_separate_ablation": true,
+    "screen_gate": {
+      "successes": 9,
+      "red_successes": 3,
+      "collisions": 0,
+      "wrong_pickups": 0
+    }
+  },
+  "P3": {
+    "development_trials": 60,
+    "minimum_successes_per_sku": 18,
+    "trials_per_sku": 20,
+    "collisions": 0,
+    "wrong_pickups": 0,
+    "report_reused9_and_remaining51_separately": true
+  },
+  "P4": {
+    "formal_trials": 300,
+    "minimum_successes_per_sku": 95,
+    "trials_per_sku": 100,
+    "collisions": 0,
+    "wrong_pickups": 0,
+    "formal_data_in_training": false
+  },
+  "P5": {
+    "separate_versions": [
+      "reachable_continuous_positions_upright",
+      "yaw_plus_minus15_degrees",
+      "yaw_plus_minus45_degrees"
+    ],
+    "expert_reachability_and_gripper_clearance_precheck": true,
+    "new_independent_test_sets_per_version": true
+  },
+  "resources": {
+    "minimum_free_disk_gib_before_training": 20,
+    "maximum_new_training_checkpoints": 2,
+    "duplicate_raw_hdf5": false,
+    "retain_verified_videos_action_logs_frame_hashes": true
+  },
+  "status": "P0_and_bounded_P1_complete_seen_gate_failed_P2_prepared_as_design",
+  "accepted_model": false,
+  "next_priority": "matched_baseline_and_identifiable_paired_recovery_sampling_then_video_conditioning_if_needed"
+}

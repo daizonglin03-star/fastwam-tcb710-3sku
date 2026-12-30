@@ -1,0 +1,1338 @@
+{
+  "scope": "Six historical seen training layouts, not development/formal/generalization.",
+  "source": "runs/three_sku_continuation_20261109/wrist384_53_refine800/online_000400/benchmark_summary.json",
+  "layouts": [
+    {
+      "id": "layout1",
+      "label": "布局1（已见训练布局）",
+      "requests": [
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0000_wtnmc_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.106246,
+              -0.206056
+            ],
+            "wznnhz_box": [
+              0.175376,
+              -0.325992
+            ],
+            "ylcnn_box": [
+              0.229883,
+              -0.214349
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "layout_fingerprint": "4dc791fb5a52c19c01967fe9b0689efae415c2ec5ca399d3d906c07220aa57d4",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0000",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.063637,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.031643,
+          "minimum_source_edge_margin_m": 0.016246,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "seed": 2026110601,
+          "slot_by_sku": {
+            "wtnmc_box": "front_left",
+            "wznnhz_box": "rear_center",
+            "ylcnn_box": "front_right"
+          },
+          "split": "train",
+          "target_sku": "wtnmc_box",
+          "target_xy_world": [
+            0.175783,
+            0.282645
+          ],
+          "action_seed": 20261106080,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0000_wznnhz_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.106246,
+              -0.206056
+            ],
+            "wznnhz_box": [
+              0.175376,
+              -0.325992
+            ],
+            "ylcnn_box": [
+              0.229883,
+              -0.214349
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "layout_fingerprint": "4dc791fb5a52c19c01967fe9b0689efae415c2ec5ca399d3d906c07220aa57d4",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0000",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.063637,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.031643,
+          "minimum_source_edge_margin_m": 0.016246,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the red wznnhz_box carton and place it in the target bin.",
+          "seed": 2026110702,
+          "slot_by_sku": {
+            "wtnmc_box": "front_left",
+            "wznnhz_box": "rear_center",
+            "ylcnn_box": "front_right"
+          },
+          "split": "train",
+          "target_sku": "wznnhz_box",
+          "target_xy_world": [
+            0.166053,
+            0.255443
+          ],
+          "action_seed": 20261106080,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0000_ylcnn_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.106246,
+              -0.206056
+            ],
+            "wznnhz_box": [
+              0.175376,
+              -0.325992
+            ],
+            "ylcnn_box": [
+              0.229883,
+              -0.214349
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "layout_fingerprint": "4dc791fb5a52c19c01967fe9b0689efae415c2ec5ca399d3d906c07220aa57d4",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0000",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.063637,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.031643,
+          "minimum_source_edge_margin_m": 0.016246,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "seed": 2026110803,
+          "slot_by_sku": {
+            "wtnmc_box": "front_left",
+            "wznnhz_box": "rear_center",
+            "ylcnn_box": "front_right"
+          },
+          "split": "train",
+          "target_sku": "ylcnn_box",
+          "target_xy_world": [
+            0.179172,
+            0.284426
+          ],
+          "action_seed": 20261106080,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout2",
+      "label": "布局2（已见训练布局）",
+      "requests": [
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0001_wtnmc_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.244393,
+              -0.22149
+            ],
+            "wznnhz_box": [
+              0.16058,
+              -0.321305
+            ],
+            "ylcnn_box": [
+              0.107598,
+              -0.212332
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "layout_fingerprint": "2b70f25b6364dd3b533642680ca8f320e94809260c89bc9d340ece0287383890",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0001",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.070931,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.028973,
+          "minimum_source_edge_margin_m": 0.005607,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "seed": 2026110904,
+          "slot_by_sku": {
+            "wtnmc_box": "front_right",
+            "wznnhz_box": "rear_center",
+            "ylcnn_box": "front_left"
+          },
+          "split": "train",
+          "target_sku": "wtnmc_box",
+          "target_xy_world": [
+            0.174388,
+            0.284054
+          ],
+          "action_seed": 20261106081,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0001_wznnhz_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.244393,
+              -0.22149
+            ],
+            "wznnhz_box": [
+              0.16058,
+              -0.321305
+            ],
+            "ylcnn_box": [
+              0.107598,
+              -0.212332
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "layout_fingerprint": "2b70f25b6364dd3b533642680ca8f320e94809260c89bc9d340ece0287383890",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0001",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.070931,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.028973,
+          "minimum_source_edge_margin_m": 0.005607,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the red wznnhz_box carton and place it in the target bin.",
+          "seed": 2026111005,
+          "slot_by_sku": {
+            "wtnmc_box": "front_right",
+            "wznnhz_box": "rear_center",
+            "ylcnn_box": "front_left"
+          },
+          "split": "train",
+          "target_sku": "wznnhz_box",
+          "target_xy_world": [
+            0.169907,
+            0.283195
+          ],
+          "action_seed": 20261106081,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0001_ylcnn_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.244393,
+              -0.22149
+            ],
+            "wznnhz_box": [
+              0.16058,
+              -0.321305
+            ],
+            "ylcnn_box": [
+              0.107598,
+              -0.212332
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "layout_fingerprint": "2b70f25b6364dd3b533642680ca8f320e94809260c89bc9d340ece0287383890",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0001",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.070931,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.028973,
+          "minimum_source_edge_margin_m": 0.005607,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "seed": 2026111106,
+          "slot_by_sku": {
+            "wtnmc_box": "front_right",
+            "wznnhz_box": "rear_center",
+            "ylcnn_box": "front_left"
+          },
+          "split": "train",
+          "target_sku": "ylcnn_box",
+          "target_xy_world": [
+            0.169245,
+            0.260761
+          ],
+          "action_seed": 20261106081,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout3",
+      "label": "布局3（已见训练布局）",
+      "requests": [
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0002_wtnmc_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.161138,
+              -0.335292
+            ],
+            "wznnhz_box": [
+              0.233279,
+              -0.21096
+            ],
+            "ylcnn_box": [
+              0.109979,
+              -0.206256
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "layout_fingerprint": "cb303c4808c4a23eaea80f4a079a34685f77476be065169747ae01ceab96e9b7",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0002",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.0683,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.04753,
+          "minimum_source_edge_margin_m": 0.019979,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "seed": 2026111207,
+          "slot_by_sku": {
+            "wtnmc_box": "rear_center",
+            "wznnhz_box": "front_right",
+            "ylcnn_box": "front_left"
+          },
+          "split": "train",
+          "target_sku": "wtnmc_box",
+          "target_xy_world": [
+            0.16213,
+            0.279572
+          ],
+          "action_seed": 20261106082,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0002_wznnhz_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.161138,
+              -0.335292
+            ],
+            "wznnhz_box": [
+              0.233279,
+              -0.21096
+            ],
+            "ylcnn_box": [
+              0.109979,
+              -0.206256
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "layout_fingerprint": "cb303c4808c4a23eaea80f4a079a34685f77476be065169747ae01ceab96e9b7",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0002",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.0683,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.04753,
+          "minimum_source_edge_margin_m": 0.019979,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the red wznnhz_box carton and place it in the target bin.",
+          "seed": 2026111308,
+          "slot_by_sku": {
+            "wtnmc_box": "rear_center",
+            "wznnhz_box": "front_right",
+            "ylcnn_box": "front_left"
+          },
+          "split": "train",
+          "target_sku": "wznnhz_box",
+          "target_xy_world": [
+            0.159669,
+            0.261129
+          ],
+          "action_seed": 20261106082,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0002_ylcnn_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.161138,
+              -0.335292
+            ],
+            "wznnhz_box": [
+              0.233279,
+              -0.21096
+            ],
+            "ylcnn_box": [
+              0.109979,
+              -0.206256
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "layout_fingerprint": "cb303c4808c4a23eaea80f4a079a34685f77476be065169747ae01ceab96e9b7",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0002",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.0683,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.04753,
+          "minimum_source_edge_margin_m": 0.019979,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "seed": 2026111409,
+          "slot_by_sku": {
+            "wtnmc_box": "rear_center",
+            "wznnhz_box": "front_right",
+            "ylcnn_box": "front_left"
+          },
+          "split": "train",
+          "target_sku": "ylcnn_box",
+          "target_xy_world": [
+            0.176211,
+            0.2755
+          ],
+          "action_seed": 20261106082,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout4",
+      "label": "布局4（已见训练布局）",
+      "requests": [
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0003_wtnmc_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.23941,
+              -0.216395
+            ],
+            "wznnhz_box": [
+              0.110994,
+              -0.220518
+            ],
+            "ylcnn_box": [
+              0.168514,
+              -0.328707
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "layout_fingerprint": "46c8f0492cde800d6bcfb842ec2ae4848d998c0db6fce7103bf06b4d70e9f4fa",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0003",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.073128,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.028301,
+          "minimum_source_edge_margin_m": 0.01059,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "seed": 2026111510,
+          "slot_by_sku": {
+            "wtnmc_box": "front_right",
+            "wznnhz_box": "front_left",
+            "ylcnn_box": "rear_center"
+          },
+          "split": "train",
+          "target_sku": "wtnmc_box",
+          "target_xy_world": [
+            0.173151,
+            0.268862
+          ],
+          "action_seed": 20261106083,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0003_wznnhz_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.23941,
+              -0.216395
+            ],
+            "wznnhz_box": [
+              0.110994,
+              -0.220518
+            ],
+            "ylcnn_box": [
+              0.168514,
+              -0.328707
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "layout_fingerprint": "46c8f0492cde800d6bcfb842ec2ae4848d998c0db6fce7103bf06b4d70e9f4fa",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0003",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.073128,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.028301,
+          "minimum_source_edge_margin_m": 0.01059,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the red wznnhz_box carton and place it in the target bin.",
+          "seed": 2026111611,
+          "slot_by_sku": {
+            "wtnmc_box": "front_right",
+            "wznnhz_box": "front_left",
+            "ylcnn_box": "rear_center"
+          },
+          "split": "train",
+          "target_sku": "wznnhz_box",
+          "target_xy_world": [
+            0.169327,
+            0.259051
+          ],
+          "action_seed": 20261106083,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0003_ylcnn_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.23941,
+              -0.216395
+            ],
+            "wznnhz_box": [
+              0.110994,
+              -0.220518
+            ],
+            "ylcnn_box": [
+              0.168514,
+              -0.328707
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "layout_fingerprint": "46c8f0492cde800d6bcfb842ec2ae4848d998c0db6fce7103bf06b4d70e9f4fa",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0003",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.073128,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.028301,
+          "minimum_source_edge_margin_m": 0.01059,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "seed": 2026111712,
+          "slot_by_sku": {
+            "wtnmc_box": "front_right",
+            "wznnhz_box": "front_left",
+            "ylcnn_box": "rear_center"
+          },
+          "split": "train",
+          "target_sku": "ylcnn_box",
+          "target_xy_world": [
+            0.178244,
+            0.272531
+          ],
+          "action_seed": 20261106083,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout5",
+      "label": "布局5（已见训练布局）",
+      "requests": [
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0004_wtnmc_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.095667,
+              -0.210128
+            ],
+            "wznnhz_box": [
+              0.236756,
+              -0.219681
+            ],
+            "ylcnn_box": [
+              0.17156,
+              -0.329298
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "layout_fingerprint": "38f84de49fbfe8c78b9dd7b2fdead8bd1ccd56370fb3ef12c188cded9397111e",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0004",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.07531,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.031323,
+          "minimum_source_edge_margin_m": 0.005667,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "seed": 2026111813,
+          "slot_by_sku": {
+            "wtnmc_box": "front_left",
+            "wznnhz_box": "front_right",
+            "ylcnn_box": "rear_center"
+          },
+          "split": "train",
+          "target_sku": "wtnmc_box",
+          "target_xy_world": [
+            0.175051,
+            0.263278
+          ],
+          "action_seed": 20261106084,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0004_wznnhz_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.095667,
+              -0.210128
+            ],
+            "wznnhz_box": [
+              0.236756,
+              -0.219681
+            ],
+            "ylcnn_box": [
+              0.17156,
+              -0.329298
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "layout_fingerprint": "38f84de49fbfe8c78b9dd7b2fdead8bd1ccd56370fb3ef12c188cded9397111e",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0004",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.07531,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.031323,
+          "minimum_source_edge_margin_m": 0.005667,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the red wznnhz_box carton and place it in the target bin.",
+          "seed": 2026111914,
+          "slot_by_sku": {
+            "wtnmc_box": "front_left",
+            "wznnhz_box": "front_right",
+            "ylcnn_box": "rear_center"
+          },
+          "split": "train",
+          "target_sku": "wznnhz_box",
+          "target_xy_world": [
+            0.163661,
+            0.280583
+          ],
+          "action_seed": 20261106084,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0004_ylcnn_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.095667,
+              -0.210128
+            ],
+            "wznnhz_box": [
+              0.236756,
+              -0.219681
+            ],
+            "ylcnn_box": [
+              0.17156,
+              -0.329298
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "layout_fingerprint": "38f84de49fbfe8c78b9dd7b2fdead8bd1ccd56370fb3ef12c188cded9397111e",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0004",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.07531,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.031323,
+          "minimum_source_edge_margin_m": 0.005667,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "seed": 2026112015,
+          "slot_by_sku": {
+            "wtnmc_box": "front_left",
+            "wznnhz_box": "front_right",
+            "ylcnn_box": "rear_center"
+          },
+          "split": "train",
+          "target_sku": "ylcnn_box",
+          "target_xy_world": [
+            0.175386,
+            0.256631
+          ],
+          "action_seed": 20261106084,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "layout6",
+      "label": "布局6（已见训练布局）",
+      "requests": [
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0005_wtnmc_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.175681,
+              -0.336056
+            ],
+            "wznnhz_box": [
+              0.105545,
+              -0.223076
+            ],
+            "ylcnn_box": [
+              0.231095,
+              -0.206214
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "layout_fingerprint": "098e40d1634246ba83d14161d149f6061337d2c012767b8652e5e49ce0b78ee1",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0005",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.07055,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.036287,
+          "minimum_source_edge_margin_m": 0.018905,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "seed": 2026112116,
+          "slot_by_sku": {
+            "wtnmc_box": "rear_center",
+            "wznnhz_box": "front_left",
+            "ylcnn_box": "front_right"
+          },
+          "split": "train",
+          "target_sku": "wtnmc_box",
+          "target_xy_world": [
+            0.179171,
+            0.258252
+          ],
+          "action_seed": 20261106085,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0005_wznnhz_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.175681,
+              -0.336056
+            ],
+            "wznnhz_box": [
+              0.105545,
+              -0.223076
+            ],
+            "ylcnn_box": [
+              0.231095,
+              -0.206214
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "layout_fingerprint": "098e40d1634246ba83d14161d149f6061337d2c012767b8652e5e49ce0b78ee1",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0005",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.07055,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.036287,
+          "minimum_source_edge_margin_m": 0.018905,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the red wznnhz_box carton and place it in the target bin.",
+          "seed": 2026112217,
+          "slot_by_sku": {
+            "wtnmc_box": "rear_center",
+            "wznnhz_box": "front_left",
+            "ylcnn_box": "front_right"
+          },
+          "split": "train",
+          "target_sku": "wznnhz_box",
+          "target_xy_world": [
+            0.163925,
+            0.266033
+          ],
+          "action_seed": 20261106085,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the red wznnhz_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        },
+        {
+          "episode_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0005_ylcnn_box",
+          "fixed_placement_region_by_sku": false,
+          "initial_layout_applied_before_recording": true,
+          "initial_positions_xy_m": {
+            "wtnmc_box": [
+              0.175681,
+              -0.336056
+            ],
+            "wznnhz_box": [
+              0.105545,
+              -0.223076
+            ],
+            "ylcnn_box": [
+              0.231095,
+              -0.206214
+            ]
+          },
+          "initial_yaw_rad": 0.0,
+          "instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "layout_fingerprint": "098e40d1634246ba83d14161d149f6061337d2c012767b8652e5e49ce0b78ee1",
+          "layout_group_id": "source_v4_20261106_a_source_marker_triangle_v4_single_train_0005",
+          "layout_version": "source_marker_triangle_v4",
+          "minimum_footprint_clearance_m": 0.07055,
+          "minimum_gripper_to_other_footprint_clearance_m": 0.036287,
+          "minimum_source_edge_margin_m": 0.018905,
+          "placement_goal": "any_collision_free_stable_location_inside_basket",
+          "prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "seed": 2026112318,
+          "slot_by_sku": {
+            "wtnmc_box": "rear_center",
+            "wznnhz_box": "front_left",
+            "ylcnn_box": "front_right"
+          },
+          "split": "train",
+          "target_sku": "ylcnn_box",
+          "target_xy_world": [
+            0.169078,
+            0.264039
+          ],
+          "action_seed": 20261106085,
+          "save_recovery_snapshots": true,
+          "snapshot_steps": [
+            96,
+            160,
+            224,
+            288,
+            352,
+            416,
+            480
+          ],
+          "policy_instruction": "Pick up the blue and white ylcnn_box carton and place it in the target bin.",
+          "image_preprocessing": {
+            "external_crop_xyxy": [
+              120,
+              120,
+              360,
+              360
+            ],
+            "size": 224,
+            "source_size": [
+              480,
+              640
+            ],
+            "wrist_crop_xyxy": [
+              128,
+              96,
+              512,
+              480
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

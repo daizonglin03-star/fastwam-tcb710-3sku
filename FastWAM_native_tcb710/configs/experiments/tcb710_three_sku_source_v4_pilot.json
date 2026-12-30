@@ -1,0 +1,371 @@
+{
+  "schema": "tcb710_experiment_design_v2",
+  "status": "physical_pilot",
+  "created_date": "2026-11-05",
+  "requirements_revision": 4,
+  "timezone": "Asia/Shanghai",
+  "executable_by_existing_scripts": true,
+  "document": "docs/TCB710_THREE_SKU_EXPERIMENT_PLAN.md",
+  "scope": [
+    "choose_one_sku"
+  ],
+  "skus": [
+    "wtnmc_box",
+    "wznnhz_box",
+    "ylcnn_box"
+  ],
+  "instruction_by_sku": {
+    "wtnmc_box": "Pick up the yellow and green wtnmc_box carton and place it in the target bin.",
+    "wznnhz_box": "Pick up the red wznnhz_box carton and place it in the target bin.",
+    "ylcnn_box": "Pick up the blue and white ylcnn_box carton and place it in the target bin."
+  },
+  "text_template": "A video recorded from a robot's point of view executing the following instruction: {instruction}",
+  "policy_inputs": [
+    "current_external_rgb",
+    "current_wrist_rgb",
+    "current_measured_state8",
+    "current_instruction_text"
+  ],
+  "model_architecture": "original_fastwam_no_additional_learned_modules",
+  "action_space": "world_eef_target_downward_rotvec_v1",
+  "state_space": "measured_eef_downward_rotvec_gripper_pos_vel_v1",
+  "initialization": {
+    "training_checkpoint": "runs/native_smallstep100_r11/step_000500.pt",
+    "deployment_regression_checkpoint": "checkpoints/tcb710_native_r11/fastwam_tcb710_native.pt",
+    "normalization": "audit_training_workspace_coverage_then_freeze_old_stats_or_explicitly_warmstart_with_new_train_only_stats"
+  },
+  "simulation_assistance": {
+    "task_completion": "per_object_simulation_ground_truth",
+    "gripper_closure_gate": "existing_distance_gate_retargeted_to_current_sku",
+    "expert_motion_during_policy_rollout": false,
+    "object_coordinates_as_policy_inputs": false,
+    "reset_between_subtasks": false,
+    "teleport_between_subtasks": false,
+    "automatic_retry_in_primary_acceptance": false
+  },
+  "scene_design": {
+    "layout_version": "source_marker_triangle_v4",
+    "source_slot_ids": [
+      "front_left",
+      "front_right",
+      "rear_center"
+    ],
+    "initial_source_slots_xy_m": [
+      [
+        0.105,
+        -0.213708
+      ],
+      [
+        0.235,
+        -0.213708
+      ],
+      [
+        0.17,
+        -0.326292
+      ]
+    ],
+    "default_position_by_sku_xy_m": {
+      "wtnmc_box": [
+        0.105,
+        -0.213708
+      ],
+      "wznnhz_box": [
+        0.235,
+        -0.213708
+      ],
+      "ylcnn_box": [
+        0.17,
+        -0.326292
+      ]
+    },
+    "reference_position_xy_m": [
+      0.17,
+      -0.27
+    ],
+    "row_direction": "equilateral_triangle_with_single_rear_vertex_to_limit_arm_extension",
+    "adjacent_center_spacing_m": 0.13,
+    "first_sku_anchor_at_leftmost_slot": false,
+    "minimum_object_footprint_clearance_m": 0.035,
+    "object_sizes_xyz_m": {
+      "wtnmc_box": [
+        0.06,
+        0.04,
+        0.11
+      ],
+      "wznnhz_box": [
+        0.05,
+        0.03,
+        0.09
+      ],
+      "ylcnn_box": [
+        0.06,
+        0.04,
+        0.11
+      ]
+    },
+    "slot_assignment_permutations": 6,
+    "assign_skus_to_slots_independently_of_target": true,
+    "resample_positions_between_independent_episodes": true,
+    "reposition_objects_between_subtasks_in_one_session": false,
+    "initial_xy_jitter_half_range_m": 0.01,
+    "initial_yaw_rad": 0.0,
+    "basket_pose": "fixed",
+    "basket_physics": "existing_visual_mesh_and_support_proxy_simplification",
+    "basket_interior_polygon": [
+      [
+        0.005,
+        0.135
+      ],
+      [
+        0.335,
+        0.135
+      ],
+      [
+        0.335,
+        0.405
+      ],
+      [
+        0.005,
+        0.405
+      ]
+    ],
+    "placement_goal": "any_collision_free_stable_location_inside_basket",
+    "fixed_placement_region_by_sku": false,
+    "expert_placement_sampling": "choose_available_basket_space_from_occupancy_independently_of_sku",
+    "camera_preprocessing": "freeze_fixed_roi_covering_task_workspace_after_P0_visibility_audit",
+    "initial_image_size_per_camera": [
+      224,
+      224
+    ],
+    "workspace_bounds": "freeze_after_P0_reachability_and_collision_audit",
+    "source_marker_bounds_xy_m": [
+      [
+        0.06,
+        0.28
+      ],
+      [
+        -0.41,
+        -0.13
+      ]
+    ],
+    "source_edge_margin_m": 0.005,
+    "open_gripper_xy_half_extent_m": [
+      0.015,
+      0.06
+    ],
+    "minimum_gripper_to_other_clearance_m": 0.01,
+    "gripper_envelope_evidence": "runs/three_sku_source_layout_v4/initial_open_gripper_geometry.json"
+  },
+  "pilot": {
+    "seed": 2026110401,
+    "single_layout_permutations": 6,
+    "single_targets_per_layout": 3,
+    "single_jitter_repeats": 2,
+    "single_trials": 36,
+    "sequence_order_permutations": 6,
+    "sequence_layouts_per_order": 2,
+    "sequence_sessions": 12,
+    "single_required_successes": 36,
+    "sequence_required_successes": 12,
+    "eligible_for_formal_test": false
+  },
+  "single_dataset": {
+    "group_key": "layout_group_id_including_all_target_branches_retries_and_recoveries",
+    "targets_per_group": 3,
+    "train": {
+      "seed": 2026110545,
+      "layout_groups": 6,
+      "expert_episodes": 18
+    },
+    "validation": {
+      "seed": 2026110546,
+      "layout_groups": 0,
+      "expert_episodes": 0
+    },
+    "development": {
+      "seed": 2026110543,
+      "layout_groups": 20,
+      "policy_trials": 60
+    },
+    "formal": {
+      "seed": 2026110544,
+      "layout_groups": 100,
+      "policy_trials": 300
+    }
+  },
+  "sequence_dataset": {
+    "group_key": "whole_session_including_all_segments_retries_and_recoveries",
+    "segments_per_successful_session": 3,
+    "order_permutations": 6,
+    "train": {
+      "seed": 2026110421,
+      "sessions": 60,
+      "expert_segments": 180
+    },
+    "validation": {
+      "seed": 2026110422,
+      "sessions": 12,
+      "expert_segments": 36
+    },
+    "development": {
+      "seed": 2026110423,
+      "sessions": 12,
+      "max_policy_segments": 36
+    },
+    "formal": {
+      "seed": 2026110424,
+      "sessions": 60,
+      "sessions_per_order": 10,
+      "max_policy_segments": 180
+    }
+  },
+  "split_rules": {
+    "assign_before_collection": true,
+    "fit_normalization_on_training_only": true,
+    "share_layout_groups_across_splits": false,
+    "share_formal_layout_groups_between_modes": false,
+    "reuse_formal_failures_for_training_then_retest_same_formal_set": false,
+    "corrective_rollout_layouts": "training_split_only_keep_development_and_formal_snapshots_out_of_training",
+    "pad_action_horizons_at_task_boundaries": true
+  },
+  "initial_training_recipe": {
+    "learning_rate": 1e-05,
+    "micro_batch": 2,
+    "gradient_accumulation": 4,
+    "initial_update_budget": 2000,
+    "conditional_extended_update_budget": 4000,
+    "validation_every_updates": 500,
+    "action_blocks": 16,
+    "video_kv_blocks": 9,
+    "video_qo_blocks": 6,
+    "video_patch": true,
+    "video_ffn_blocks": 1,
+    "first_action_weight": 2.0,
+    "weighted_action_steps": 16,
+    "low_source_frame_sampling_probability": 0.25,
+    "sequence_phase_single_data_sampling_probability": 0.5,
+    "sample_skus_uniformly": true,
+    "balance_sequence_segment_indices": true,
+    "offline_expert_reference_step_cap_m": 0.0072
+  },
+  "initial_inference_recipe": {
+    "action_horizon": 32,
+    "denoise_steps": 20,
+    "execute_chunk_steps": 16,
+    "flow_accumulator": "float32",
+    "noise": "fresh_seeded_noise_per_replan",
+    "single_step_budget": 800,
+    "session_step_budget": 2600,
+    "freeze_step_budgets_after_pilot": true,
+    "flush_pending_actions_and_conditions_on_target_switch": true
+  },
+  "proposed_success_contract": {
+    "control_hz": 20,
+    "target_lift_min_m": 0.04,
+    "wrong_object_pickup": "bilateral_grasp_of_non_target_and_lift_at_least_0.01_m",
+    "linear_speed_below_m_s": 0.02,
+    "angular_speed_below_rad_s": 0.2,
+    "single_stable_control_steps": 20,
+    "final_all_objects_stable_control_steps": 40,
+    "basket_boundary_margin_m": 0.005,
+    "containment": "transformed_object_box_corners_inside_calibrated_basket_region_with_stable_physical_support",
+    "support_height_tolerance": "calibrate_support_geometry_in_P0_not_fixed_per_sku_root_height",
+    "fixed_placement_position_required": false,
+    "fixed_placement_orientation_required": false,
+    "all_completed_objects_rechecked_continuously": true
+  },
+  "gates": {
+    "single_development": {
+      "trials_per_sku": 20,
+      "min_successes_per_sku": 18,
+      "max_wrong_pickups": 0,
+      "max_unexpected_collisions": 0
+    },
+    "sequence_development": {
+      "sessions": 12,
+      "min_complete_successes": 11,
+      "max_wrong_pickups": 0,
+      "max_unexpected_collisions": 0
+    },
+    "single_formal": {
+      "trials_per_sku": 100,
+      "min_successes_per_sku": 95,
+      "max_wrong_pickups": 0,
+      "max_unexpected_collisions": 0
+    },
+    "sequence_formal": {
+      "sessions": 60,
+      "min_complete_successes": 54,
+      "sessions_per_order": 10,
+      "min_successes_per_order": 8,
+      "max_wrong_pickups": 0,
+      "max_unexpected_collisions": 0
+    }
+  },
+  "experiment_arms": [
+    {
+      "id": "B0",
+      "purpose": "preserved_original_single_sku_regression"
+    },
+    {
+      "id": "B1",
+      "purpose": "frozen_r11_multi_target_interface_transfer_diagnostic"
+    },
+    {
+      "id": "E1",
+      "purpose": "three_sku_paired_data_with_correct_per_episode_text"
+    },
+    {
+      "id": "E2",
+      "purpose": "matched_training_and_inference_control_using_one_constant_generic_instruction"
+    },
+    {
+      "id": "E3",
+      "purpose": "single_and_continuous_session_segments_mixed_training"
+    },
+    {
+      "id": "E4",
+      "purpose": "failure_triggered_train_only_expert_corrections",
+      "conditional": true
+    }
+  ],
+  "reporting_units": {
+    "single_sku_rate": "one_trial_per_layout_group_for_each_sku",
+    "pooled_single_or_paired_comparisons": "layout_group_cluster",
+    "sequence_rate": "whole_session",
+    "record_failed_attempts": true,
+    "record_raw_gripper_intent_and_gate_blocked_wrong_target_attempts": true,
+    "timing": [
+      "simulated_control_steps",
+      "wall_clock_seconds"
+    ]
+  },
+  "collect_skus": [
+    "wtnmc_box",
+    "wznnhz_box",
+    "ylcnn_box"
+  ],
+  "recording": {
+    "base_config": "configs/tcb710_native_smallstep_expert.json",
+    "reference_step_cap_m": 0.0072,
+    "max_tracking_gap_m": 0.025,
+    "source_pose_jitter_m": 0.01,
+    "target_placement_jitter_m": 0.015,
+    "reserve_disk_gib": 15,
+    "workers": 3
+  },
+  "collection_batch_id": "source_v4_pilot_reachable",
+  "quantity_plan": {
+    "initial_successful_episodes_per_sku": 100,
+    "training_per_sku": 80,
+    "validation_per_sku": 20,
+    "conditional_expansion_per_sku": [
+      300,
+      600,
+      1000
+    ],
+    "expansion_rule": "Add new train-only layouts and failure-driven complete demonstrations after closed-loop development diagnosis. Quantity is not an acceptance criterion.",
+    "initial_total_episodes": 300,
+    "estimated_raw_gib_at_0p41_per_episode": 123
+  }
+}

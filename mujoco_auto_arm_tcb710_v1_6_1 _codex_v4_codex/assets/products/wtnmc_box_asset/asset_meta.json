@@ -1,0 +1,53 @@
+{
+  "name": "wtnmc_box",
+  "units": "meters",
+  "up_axis": "Z",
+  "centroid": "origin",
+  "normals": "outward_face_perpendicular",
+  "size_xyz_m": {
+    "width_x": 0.06,
+    "depth_y": 0.04,
+    "height_z": 0.11
+  },
+  "face_map": {
+    "front(-Y)": "1.jpg",
+    "back(+Y)": "2.jpg",
+    "left(-X)": "4.jpg",
+    "right(+X)": "3.jpg",
+    "top(+Z)": "5.jpg",
+    "bottom(-Z)": "6.jpg"
+  },
+  "face_rotate_cw_deg": {
+    "bottom": 270.0
+  },
+  "face_uv_rotate_cw_deg": {
+    "bottom": 90.0
+  },
+  "texture_sizes": {
+    "front": {
+      "w": 599,
+      "h": 1024
+    },
+    "back": {
+      "w": 615,
+      "h": 1024
+    },
+    "left": {
+      "w": 387,
+      "h": 1024
+    },
+    "right": {
+      "w": 387,
+      "h": 1024
+    },
+    "top": {
+      "w": 881,
+      "h": 556
+    },
+    "bottom": {
+      "w": 880,
+      "h": 553
+    }
+  },
+  "isaac_import": "Isaac Sim: File > Import wtnmc_box.obj (enable Import Materials). Or: ./isaaclab.sh -p scripts/tools/convert_mesh.py wtnmc_box.obj wtnmc_box.usd --make-instanceable --collision-approximation convexHull"
+}

@@ -1,0 +1,8 @@
+{
+  "simulation": {"seed": 20261020, "gui": true, "video": true},
+  "task": {
+    "type": "waypoints",
+    "waypoints_xyz": [[0.0, -0.25, 1.05], [0.12, -0.20, 1.15], [0.0, -0.25, 1.05]]
+  },
+  "motion": {"speed_scale": 0.65}
+}

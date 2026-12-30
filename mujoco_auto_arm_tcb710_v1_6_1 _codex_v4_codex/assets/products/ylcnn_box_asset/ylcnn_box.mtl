@@ -1,0 +1,55 @@
+# materials
+newmtl mat_front
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.050 0.050 0.050
+Ns 20.0
+d 1.0
+illum 2
+map_Kd textures/front.jpg
+
+newmtl mat_back
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.050 0.050 0.050
+Ns 20.0
+d 1.0
+illum 2
+map_Kd textures/back.jpg
+
+newmtl mat_left
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.050 0.050 0.050
+Ns 20.0
+d 1.0
+illum 2
+map_Kd textures/left.jpg
+
+newmtl mat_right
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.050 0.050 0.050
+Ns 20.0
+d 1.0
+illum 2
+map_Kd textures/right.jpg
+
+newmtl mat_top
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.050 0.050 0.050
+Ns 20.0
+d 1.0
+illum 2
+map_Kd textures/top.jpg
+
+newmtl mat_bottom
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.050 0.050 0.050
+Ns 20.0
+d 1.0
+illum 2
+map_Kd textures/bottom.jpg
+

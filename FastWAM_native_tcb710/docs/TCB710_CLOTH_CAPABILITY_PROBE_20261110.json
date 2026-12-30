@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-10",
+  "timezone": "Asia/Shanghai",
+  "python": "/home/yhn/miniforge3/envs/tcb710_sim/bin/python",
+  "mujoco_version": "3.16.0",
+  "package": "/home/yhn/miniforge3/envs/tcb710_sim/lib/python3.10/site-packages/mujoco/__init__.py",
+  "has_flex_object": true,
+  "probe": "standalone_flexcomp_compile_and_step",
+  "xml": "<mujoco model=\"cloth_capability_probe\"><option timestep=\"0.002\"/><worldbody><geom name=\"floor\" type=\"plane\" size=\"1 1 .01\"/><flexcomp name=\"cloth\" type=\"grid\" count=\"9 9 1\" spacing=\".015 .015 .015\" dim=\"2\" pos=\"0 0 .2\" radius=\".001\" mass=\".02\"><edge equality=\"true\" damping=\".001\"/></flexcomp></worldbody></mujoco>",
+  "steps": 200,
+  "result": {
+    "nflex": 1,
+    "vertices": 81,
+    "elements": 128,
+    "sim_seconds": 0.4000000000000003,
+    "finite_state": true,
+    "initial_mean_z_m": 0.19999999999999998,
+    "final_mean_z_m": 0.0006362789460882257,
+    "warning_counts": [0, 0, 0, 0, 0, 0, 0]
+  },
+  "scope": "Isolated engine capability only; no robot-cloth integration, grasping, material calibration, real-data conversion or training performed."
+}

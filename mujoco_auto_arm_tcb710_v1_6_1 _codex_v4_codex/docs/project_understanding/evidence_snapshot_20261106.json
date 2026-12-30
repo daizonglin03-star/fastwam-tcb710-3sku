@@ -1,0 +1,481 @@
+{
+  "purpose": "Read-only project understanding and resume evidence snapshot; not a new physical acceptance run",
+  "captured_at": "2026-11-06T14:39:10.853415+08:00",
+  "timezone": "Asia/Shanghai",
+  "user_declared_role": {
+    "project_lead": true,
+    "substantial_AI_assisted_implementation": true,
+    "currently_learning_implementation": true,
+    "target": "Embodied AI / robot manipulation algorithms"
+  },
+  "roots": {
+    "simulation": "/home/yhn/Documents/dzl/code_git_wam/mujoco_auto_arm_tcb710_v1_6_1 _codex_v4_codex",
+    "fastwam": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710"
+  },
+  "native_single_sku": {
+    "formal": {
+      "passed": true,
+      "stage": "formal_acceptance",
+      "trials": 20,
+      "successes": 20,
+      "collisions": 0,
+      "checkpoint": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/native_smallstep100_r11/step_000500.pt",
+      "checkpoint_sha256": "36100a3ddf1825185fe0f7cdeb6ff19f866e4df3b42bf24a7aadd18d5cba74c4",
+      "additional_learned_modules": 0,
+      "policy_inputs": [
+        "current_dual_RGB",
+        "current_measured_state8",
+        "task_text"
+      ]
+    },
+    "formal_executed_actions": 8639,
+    "formal_step_range": [
+      402,
+      477
+    ],
+    "full_checkpoint_reload": {
+      "passed": true,
+      "kind": "exported_full_upstream_checkpoint_strict_load_and_physical_validation",
+      "trials": 3,
+      "successes": 3,
+      "collisions": 0,
+      "checkpoint": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/checkpoints/tcb710_native_r11/fastwam_tcb710_native.pt",
+      "added_model_keys": 0
+    },
+    "inference_settings": {
+      "action_horizon": 32,
+      "denoise_steps": 20,
+      "chunk_steps": 16,
+      "flow_accumulator_dtype": "float32",
+      "model_dtype": "bfloat16",
+      "fresh_seeded_noise_each_replan": true
+    },
+    "last_training_phase": {
+      "init": "runs/native_steady196_r10/step_002500.pt",
+      "train_episodes": 80,
+      "val_episodes": 20,
+      "train_actions": 38034,
+      "trainable_parameters": 909558791,
+      "added_parameters": 0,
+      "objective": "upstream_action_flow_matching_weighted_by_scheduler_and_padding_mask",
+      "lr": 1e-05
+    },
+    "expert_quality": {
+      "kind": "expert_dataset_physical_quality_not_model_acceptance",
+      "attempts": 100,
+      "successes": 100,
+      "train_episodes": 80,
+      "val_episodes": 20,
+      "train_actions": 38034,
+      "val_actions": 9500,
+      "target_current_gap_m": {
+        "median": 0.0059306289616640195,
+        "p95": 0.009926570397528433,
+        "max": 0.011004357890285399
+      },
+      "adjacent_absolute_target_change_m": {
+        "median": 0.0,
+        "p95": 0.007200000069041537,
+        "max": 0.008610182484422205
+      }
+    },
+    "scope": "Fixed scene, wtnmc_box, fixed basket and instruction, start X=[0.15,0.19], Y=[-0.29,-0.25] m; no unseen-SKU or real-robot claim",
+    "training_history_caveat": "Last phase samples80 training trajectories; initialization had earlier training and statistics retain previous training coverage"
+  },
+  "three_sku": {
+    "ordinary_collection": {
+      "completed": true,
+      "recorded_episodes": 612,
+      "quality_pass": 612,
+      "per_sku": {
+        "wtnmc_box": {
+          "train": 180,
+          "validation": 24
+        },
+        "wznnhz_box": {
+          "train": 180,
+          "validation": 24
+        },
+        "ylcnn_box": {
+          "train": 180,
+          "validation": 24
+        }
+      },
+      "total_raw_GiB": 250.91486791986972,
+      "max_tracking_gap_m": 0.012011264748734957,
+      "minimum_stable_tail_steps": 48,
+      "non_target_max_lift_m": 0.0,
+      "independent_full_audit_pending": false,
+      "learned_policy_evaluated": false,
+      "independent_full_audit_passed": true,
+      "dataset_index": "dataset612/dataset_manifest.json"
+    },
+    "ordinary_dataset_counts": {
+      "total_episodes": 612,
+      "total_actions": 289879,
+      "total_raw_gib": 250.91486791986972,
+      "per_sku": {
+        "wtnmc_box": {
+          "episodes": 204,
+          "train": 180,
+          "validation": 24,
+          "distinct_start_positions": 204,
+          "slot_counts": {
+            "front_left": 68,
+            "front_right": 68,
+            "rear_center": 68
+          },
+          "actions": 95405,
+          "raw_gib": 83.91477236617357
+        },
+        "wznnhz_box": {
+          "episodes": 204,
+          "train": 180,
+          "validation": 24,
+          "distinct_start_positions": 204,
+          "slot_counts": {
+            "rear_center": 68,
+            "front_right": 68,
+            "front_left": 68
+          },
+          "actions": 99117,
+          "raw_gib": 85.27398324385285
+        },
+        "ylcnn_box": {
+          "episodes": 204,
+          "train": 180,
+          "validation": 24,
+          "distinct_start_positions": 204,
+          "slot_counts": {
+            "front_right": 68,
+            "front_left": 68,
+            "rear_center": 68
+          },
+          "actions": 95357,
+          "raw_gib": 81.7261123098433
+        }
+      },
+      "train_validation_layout_overlap": 0,
+      "duplicate_episode_files": 0
+    },
+    "r21_development": [
+      {
+        "step": 500,
+        "validation_loss": 0.005652788423685706,
+        "trials": 9,
+        "successes": 1,
+        "collisions": 3,
+        "wrong_pickups": 0,
+        "by_sku": {
+          "wtnmc_box": {
+            "trials": 3,
+            "successes": 0
+          },
+          "wznnhz_box": {
+            "trials": 3,
+            "successes": 0
+          },
+          "ylcnn_box": {
+            "trials": 3,
+            "successes": 1
+          }
+        }
+      },
+      {
+        "step": 1000,
+        "validation_loss": 0.004000052087697744,
+        "trials": 9,
+        "successes": 3,
+        "collisions": 3,
+        "wrong_pickups": 0,
+        "by_sku": {
+          "wtnmc_box": {
+            "trials": 3,
+            "successes": 2
+          },
+          "wznnhz_box": {
+            "trials": 3,
+            "successes": 0
+          },
+          "ylcnn_box": {
+            "trials": 3,
+            "successes": 1
+          }
+        }
+      },
+      {
+        "step": 1500,
+        "validation_loss": 0.003620318669951909,
+        "trials": 9,
+        "successes": 0,
+        "collisions": 4,
+        "wrong_pickups": 0,
+        "by_sku": {
+          "wtnmc_box": {
+            "trials": 3,
+            "successes": 0
+          },
+          "wznnhz_box": {
+            "trials": 3,
+            "successes": 0
+          },
+          "ylcnn_box": {
+            "trials": 3,
+            "successes": 0
+          }
+        }
+      }
+    ],
+    "r22_data": {
+      "passed": true,
+      "train_episodes": 601,
+      "validation_episodes": 72,
+      "training_only_recovery_episodes": 61,
+      "complete_counterfactual_state_groups": 14,
+      "counterfactual_paired_physics_and_RGB_verified": true,
+      "per_episode_condition_matches_official_text_loader": true,
+      "terminal_padding_verified_all_episodes": true
+    },
+    "r22_config": {
+      "steps": 600,
+      "batch": 1,
+      "accum": 6,
+      "lr": 5e-06,
+      "train_episodes": 601,
+      "val_episodes": 72,
+      "train_actions": 282278,
+      "trainable_parameters": 915159047,
+      "added_parameters": 0,
+      "objective": "upstream_action_flow_matching_weighted_by_scheduler_and_padding_mask",
+      "paired_initial_probability": 0.2,
+      "paired_recovery_probability": 0.2,
+      "recovery_sample_probability": 0.35,
+      "first_action_weight": 2.0,
+      "weighted_action_steps": 16,
+      "online_chunk_steps": 16,
+      "online_denoise_steps": 20,
+      "online_fp32_flow": true
+    },
+    "r22_progress_at_read": {
+      "step": 200,
+      "loss": 0.051138793118298054,
+      "grad_norm": 3.581132411956787,
+      "update_objective": "scheduler_weighted_flow_matching",
+      "observations_seen": 1200,
+      "elapsed_s": 159.99,
+      "peak_gpu_GiB": 28.516749382019043
+    },
+    "r22_development200": {
+      "trials_planned": 9,
+      "trials": 9,
+      "successes": 0,
+      "collisions": 2,
+      "wrong_pickups": 0,
+      "by_sku": {
+        "wtnmc_box": {
+          "trials": 3,
+          "successes": 0
+        },
+        "wznnhz_box": {
+          "trials": 3,
+          "successes": 0
+        },
+        "ylcnn_box": {
+          "trials": 3,
+          "successes": 0
+        }
+      }
+    },
+    "execution_status_at_read": {
+      "status": "running_r23_with_consistent_closure_labels",
+      "updated_at": "2026-11-06T14:34:50.538092+08:00",
+      "goal_complete": false,
+      "scene_layout_version": "source_marker_triangle_v4",
+      "no_accepted_three_sku_checkpoint": true,
+      "active_stage": "r23_original_fastwam_targeted_training",
+      "targeted_data": {
+        "accepted": 79,
+        "by_sku": {
+          "wtnmc_box": 27,
+          "wznnhz_box": 26,
+          "ylcnn_box": 26
+        },
+        "complete_paired_state_groups": 14,
+        "closure_contact_continuations": 18,
+        "superseded_branches_excluded": 6,
+        "train_episodes": 619,
+        "validation_episodes": 72,
+        "validation_and_stats_unchanged": true,
+        "full_input_audit_passed": true
+      }
+    },
+    "scope": "Known3 SKUs, triangle130mm,6 permutations,world XY jitter +/-10mm,one requested item per task; no accepted three-SKU policy in evidence read"
+  },
+  "new_verification_in_this_task": {
+    "existing_tests": {
+      "python": "/home/yhn/miniforge3/envs/tcb710_sim/bin/python",
+      "environment": {
+        "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1"
+      },
+      "command_arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "tests/test_fastwam_target_contract.py",
+        "tests/test_fastwam_online_bridge_contract.py",
+        "tests/test_tcb710_servo.py",
+        "tests/test_action_normalization.py"
+      ],
+      "exit_code": 0,
+      "passed": 31,
+      "pytest_reported_seconds": 0.24,
+      "initial_base_python_attempt": "Blocked before tests by unrelated ROS pytest plugin missing lark; corrected environment passed"
+    },
+    "official_src_comparison": {
+      "upstream_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+      "tracked_diff_empty": true,
+      "working_diff_empty": true,
+      "untracked_nonignored_src_files": []
+    },
+    "raw_file_existence_checks": {
+      "ordinary_unique_files": 612,
+      "prepared_unique_files": 673,
+      "all_exist": true,
+      "train_validation_source_disjoint": true,
+      "train_validation_layout_disjoint": true
+    },
+    "raw_hdf5_sample": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/batch_a/episodes/source_v4_20261106_a_source_marker_triangle_v4_single_train_0000_wtnmc_box.hdf5",
+      "schema": "autoarm_hdf5_episode_v3",
+      "complete": true,
+      "success": true,
+      "control_hz": 20,
+      "depth_recorded": false,
+      "action_count": 447,
+      "datasets": {
+        "cameraColor/external": {
+          "shape": [
+            448,
+            480,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "cameraColor/wrist": {
+          "shape": [
+            448,
+            480,
+            640,
+            3
+          ],
+          "dtype": "uint8"
+        },
+        "action": {
+          "shape": [
+            447,
+            7
+          ],
+          "dtype": "float32"
+        },
+        "joint": {
+          "shape": [
+            448,
+            8
+          ],
+          "dtype": "float32"
+        },
+        "joint_velocity": {
+          "shape": [
+            448,
+            8
+          ],
+          "dtype": "float32"
+        },
+        "eef_pose": {
+          "shape": [
+            448,
+            7
+          ],
+          "dtype": "float32"
+        },
+        "state/controller_reset_before_action": {
+          "shape": [
+            447
+          ],
+          "dtype": "int32"
+        }
+      }
+    },
+    "limits": [
+      "Historical20-trial policy acceptance not rerun",
+      "Full raw250GiB hashes not recomputed; existing independent audit cited",
+      "Full12.74GiB model not rehashed; historical checkpoint hash cited",
+      "No training or collection process started or stopped; concurrent files may change after reading"
+    ]
+  },
+  "sources": {
+    "native_formal": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/native_smallstep100_r11_acceptance/result.json",
+      "sha256_at_read": "9a65af4b1225ea4d754dc4fe41b4591d57bacd8755c039f76fe7f4fee8cdff32"
+    },
+    "native_final": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/native_final/final_result.json",
+      "sha256_at_read": "a04757a679591f300f4970f6d497106049a693b0dba7f4f53fc1c3f3a0818649"
+    },
+    "native_reload": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/native_smallstep100_r11_export_reload/export_reload_audit.json",
+      "sha256_at_read": "9129ad12c922ceabf173ea80224468378d05ee4cd64a6a3842ea5936c8498e11"
+    },
+    "native_training_config": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/native_smallstep100_r11/run_config.json",
+      "sha256_at_read": "7180cd21b561200a0d88f8bcab012a39559a3afab7d6df38501d7aed451ba901"
+    },
+    "native_expert_quality": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/native_smallstep100_raw/final_physical_quality_audit.json",
+      "sha256_at_read": "4bb82c07006020000e2cb1430e1e38fb99207e4630d3d1699221e98d6b569445"
+    },
+    "three_sku_collection": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/collection612_summary.json",
+      "sha256_at_read": "55c958e2aa2b3145dffd4b9e6c9d9d85ba5991028155d99a911f89e364e1c2ea"
+    },
+    "three_sku_dataset": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/dataset612/dataset_manifest.json",
+      "sha256_at_read": "008736a23ab9579113876d591625be013555aca5e7a9f01ef81b097371c0ecba"
+    },
+    "r21_analysis": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/pause_analysis.json",
+      "sha256_at_read": "6243f85f7152132daefc416cf4e9c2374c7225f6c3f2191af39ae56a4ae0f722"
+    },
+    "r22_manifest": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/targeted_r22/prepared_targeted/data_manifest.json",
+      "sha256_at_read": "ab7fc08b3fee365a0c83e83fef13cc2f103ea31e155a88dd739b290ae1674bb0"
+    },
+    "r22_input_audit": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/targeted_r22/targeted_input_audit.json",
+      "sha256_at_read": "2bbb36ad810189398fc9279b3b7243b2ecba573cc23e8b17fc4b30adb56e998d"
+    },
+    "r22_label_audit": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/targeted_r22/correction_labels_audit.json",
+      "sha256_at_read": "0721254ee114b6b95a1898e5fc51f33f5263827d93bca7a44264837de2717a9f"
+    },
+    "r22_training_config": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/targeted_r22/train_r22/run_config.json",
+      "sha256_at_read": "3b99764c513546dc7ee9b00069be1f241b9084e2b9c367176bff7479f38672b8"
+    },
+    "r22_progress": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/targeted_r22/train_r22/progress.json",
+      "sha256_at_read": "80bad6d5ee13a0f8e606bfefcf9a0e5fc187261da2eeb88ab72bfdef5e725fd4"
+    },
+    "r22_development200": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/targeted_r22/train_r22/online_000200_summary.json",
+      "sha256_at_read": "38c655aba9c67091d732c66f40e0f805445176644b531ef785b789585a78db75"
+    },
+    "execution_status": {
+      "path": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_source_v4_joint_20261106/execution_status.json",
+      "sha256_at_read": "0c5e9cf6fb81c8b1fc51686f6c8a743e79774b28a1d57084fdea6771a4d076f3"
+    }
+  }
+}

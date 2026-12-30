@@ -1,0 +1,6 @@
+# For native TCB710 MuJoCo physics, separate from legacy robosuite Panda.
+# Prefer an isolated Python 3.10 or 3.11 environment.
+numpy>=1.23,<2.0
+mujoco>=2.3.7,<4.0
+opencv-python-headless>=4.5,<5
+h5py>=3.8,<4

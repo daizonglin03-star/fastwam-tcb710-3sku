@@ -1,0 +1,7 @@
+# Install separately from the fastwam GPU/model environment.
+# Example: conda create -n fastwam-export python=3.11 -y
+# Then: python -m pip install -U lerobot h5py numpy opencv-python-headless
+h5py
+numpy
+opencv-python-headless
+lerobot[dataset]>=0.6,<0.7

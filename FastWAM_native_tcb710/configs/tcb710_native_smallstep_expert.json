@@ -1,0 +1,32 @@
+{
+  "simulation": {
+    "object_scene": "products",
+    "environment_profile": "warm_dining",
+    "gui": false,
+    "video": true,
+    "camera_width": 640,
+    "camera_height": 480,
+    "terminal_hold_frames": 0,
+    "max_control_steps": 3500,
+    "max_wall_seconds": 600.0,
+    "playback_rate": 0.0,
+    "robot": "TCB710",
+    "wrist_camera_profile": "realsense_d435i_front",
+    "external_camera_profile": "tabletop_overview",
+    "arm_motion_profile": "fast",
+    "collision_guard": true,
+    "gripper_collision_profile": "cad_hulls",
+    "contact_profile": "elliptic5_noslip2"
+  },
+  "recording": {
+    "mode": "hdf5",
+    "save_depth": false,
+    "save_skill_metadata": true,
+    "save_physics_states": true
+  },
+  "motion": {
+    "grasp_speed_profile": "adaptive",
+    "pos_tol": 0.003,
+    "speed_scale": 0.1
+  }
+}

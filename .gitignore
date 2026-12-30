@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.safetensors
+*.hdf5
+*.h5
+*.parquet
+*.mp4
+!FastWAM_native_tcb710/data/text_embeds_cache/**/*.pt

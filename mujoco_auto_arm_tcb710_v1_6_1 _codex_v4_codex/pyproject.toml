@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mujoco-auto-arm"
+version = "1.6.8"
+description = "Standalone MuJoCo TCB710 plus 4C2 gripper with Episode capture and physics replay"
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.20,<2", "opencv-python-headless>=4.5,<5", "h5py>=3.8,<4"]
+
+[project.scripts]
+mujoco-auto-arm = "autoarm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["autoarm*"]

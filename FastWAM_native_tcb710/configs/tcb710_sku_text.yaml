@@ -1,0 +1,10 @@
+model:
+  model_id: Wan-AI/Wan2.2-TI2V-5B
+  tokenizer_model_id: Wan-AI/Wan2.1-T2V-1.3B
+  redirect_common_files: true
+data:
+  train:
+    dataset_dirs: [runs/three_sku_joint_v1/text_tasks]
+    text_embedding_cache_dir: data/text_embeds_cache/tcb710
+    context_len: 128
+overwrite: false

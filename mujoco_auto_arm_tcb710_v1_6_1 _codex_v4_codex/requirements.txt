@@ -1,0 +1,9 @@
+# Dependency notes:
+# The original validated controller is robosuite's legacy IK_POSE API.
+# For reproducibility, clone the working simulation conda environment first.
+# This repo does not need skillwm_data, V-JEPA, checkpoints, or torch.
+numpy>=1.20,<2.0
+opencv-python-headless>=4.5,<5
+h5py>=3.8,<4
+# robosuite must be installed separately at a compatible IK_POSE version.
+# See README.md and run: python main.py doctor --probe

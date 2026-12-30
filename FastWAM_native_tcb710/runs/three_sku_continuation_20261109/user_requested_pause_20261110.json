@@ -1,0 +1,65 @@
+{
+  "requested_at": "2026-11-10T09:57:02.121001+08:00",
+  "user_requested_pause": true,
+  "target": "After100-update checkpoint and frozen SHA audit saved, pause coordinator/worker/simulator tree; incomplete100 evaluation resumes in place. Do not wait for complete18.",
+  "actions": [
+    {
+      "pid": 1412319,
+      "signal": "SIGTERM",
+      "command": "/home/yhn/miniforge3/envs/fastwam/bin/python -u /home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/audit_expert19_ratio25_after_training_v2.py --scope action4 "
+    },
+    {
+      "pid": 1405900,
+      "signal": "SIGSTOP",
+      "command": "/home/yhn/miniforge3/envs/fastwam/bin/python -u /home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/run_expert19_ratio25.py --scope action4 "
+    }
+  ],
+  "worker_allowed_only_to_current_boundary": 1406184,
+  "pending_panels_not_run": true,
+  "phase_sampler_prepared_only": true,
+  "boundary_updated_at": "2026-11-10T09:58:24.146665+08:00",
+  "reason": "User requested a suitable pause now; preserve saved100 weights and live optimizer/evaluation state.",
+  "paused_at": "2026-11-10T10:00:51.954291+08:00",
+  "paused": false,
+  "checkpoint": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/expert19_action4_ratio25/train/step_000100.pt",
+  "checkpoint_sha256": "b3d5f2e962166de3835b3c135bb3c416de75f2a78e2b00c097bc69f74855507f",
+  "checkpoint_frozen_audit": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/expert19_action4_ratio25/train/step_000100.frozen_audit.json",
+  "paused_processes": [
+    {
+      "pid": 1405900,
+      "ppid": 3132,
+      "state": "T",
+      "start_ticks": 42978524,
+      "command": "/home/yhn/miniforge3/envs/fastwam/bin/python -u /home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/run_expert19_ratio25.py --scope action4 "
+    },
+    {
+      "pid": 1406184,
+      "ppid": 1405900,
+      "state": "T",
+      "start_ticks": 42986270,
+      "command": "/home/yhn/miniforge3/envs/fastwam/bin/python /home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/run_expert19_ratio25.py --scope action4 --worker train "
+    },
+    {
+      "pid": 1414720,
+      "ppid": 1406184,
+      "state": "Z",
+      "start_ticks": 43177653,
+      "command": ""
+    }
+  ],
+  "live_optimizer_and_evaluation_state_retained": false,
+  "checkpoint_weights_on_remote": true,
+  "latest_complete_evaluation_update": 100,
+  "update100_evaluation_not_complete": false,
+  "pause_boundary": "update100 weights+SHA/frozen audit saved; case0 simulator exited, paused during completed-case cleanup/video before next RPC",
+  "no_pending_live_simulator_RPC_at_pause": true,
+  "boundary_refinement_seconds": 10.632432467013132,
+  "checkpoint_bytes": 2899002747,
+  "resume_helper": "/home/yhn/Documents/dzl/code_git_wam/FastWAM_native_tcb710/runs/three_sku_continuation_20261109/resume_paused_ratio25_20261110.py",
+  "resume_helper_sha256": "985da33073fdd2fa3f659878013b68c9064679fd4636a49024ae85f7ef4bbc6a",
+  "resumed_at": "2026-11-10T12:03:21.672451+08:00",
+  "current_status": "round_closed_gpu_released",
+  "round_closed_at": "2026-11-10T12:17:33.052018+08:00",
+  "resume_helper_valid_for_current_processes": false,
+  "original_processes_exited": true
+}

@@ -1,0 +1,89 @@
+{
+  "source_step_sha256": "7fa86e4c2efdd72508a1ff2476274916fe516e8cd3ab419692915d8c3008b03c",
+  "step_length_unit": "millimeter",
+  "mount_frame_origin_step_mm": [
+    0.246530398376365,
+    132.712059120737,
+    -157.632102720513
+  ],
+  "step_to_mount_rotation": [
+    [
+      0.9999876619905055,
+      0.0005357329935457671,
+      0.004938507560213308
+    ],
+    [
+      0.00048194011146530583,
+      -0.9999406154515466,
+      0.010887300129575308
+    ],
+    [
+      0.004944046975061859,
+      -0.010884785737078899,
+      -0.9999285363659578
+    ]
+  ],
+  "flange_plate_thickness_m": 0.00500000000000023,
+  "flange_bolt_pitch_circle_m": 0.049,
+  "camera_rear_screw_spacing_m": 0.04500000000000003,
+  "camera_plate_thickness_m": 0.003999999999999812,
+  "camera_rear_mount_center_m": [
+    0.030037983759567448,
+    -0.07880607177920554,
+    0.0022283993508503993
+  ],
+  "rgb_camera_pos_mount_m": [
+    -0.00246543279725549,
+    -0.07172481787446268,
+    0.02172702123215815
+  ],
+  "camera_case_center_mount_m": [
+    0.030035919198179013,
+    -0.07452226998155513,
+    0.013998049426193912
+  ],
+  "camera_right_mount": [
+    0.9999998838640191,
+    0.00048194600176165053,
+    -4.592138075775506e-15
+  ],
+  "camera_up_mount": [
+    0.00045288110147426544,
+    -0.9396925116537839,
+    0.3420201433256698
+  ],
+  "camera_forward_mount": [
+    -0.00016483524059343824,
+    0.3420201036048249,
+    0.9396926207859081
+  ],
+  "camera_case_size_m": [
+    0.09,
+    0.025,
+    0.02505
+  ],
+  "optical_offsets_source": "https://github.com/realsenseai/realsense-ros/blob/ros2-master/realsense2_description/urdf/_d435.urdf.xacro",
+  "optical_offsets_status": "nominal_D435i_RGB_offsets_not_hand_eye_calibrated",
+  "step_feature_ids": {
+    "robot_mount_face": 92,
+    "gripper_mount_face": 96,
+    "camera_mount_face": 121,
+    "camera_holes": [
+      1900,
+      1901
+    ]
+  },
+  "bracket_volume_m3": 5.0171845413408934e-05,
+  "mount_mesh_bounds_m": [
+    [
+      -0.03244223112278907,
+      -0.1249331166852102,
+      -0.015909999999977817
+    ],
+    [
+      0.06456472138675473,
+      0.0295999965623755,
+      0.0185232572501732
+    ]
+  ]
+}

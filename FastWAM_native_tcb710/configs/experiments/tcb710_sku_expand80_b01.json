@@ -1,0 +1,104 @@
+{
+  "schema": "tcb710_expert_collection_plan_v1",
+  "status": "training_only_independent_layout_expansion",
+  "created_date": "2026-11-05",
+  "skus": [
+    "wtnmc_box",
+    "wznnhz_box",
+    "ylcnn_box"
+  ],
+  "collect_skus": [
+    "wtnmc_box",
+    "wznnhz_box",
+    "ylcnn_box"
+  ],
+  "instruction_by_sku": {
+    "wtnmc_box": "Pick up the wtnmc_box carton and place it in the target bin.",
+    "wznnhz_box": "Pick up the wznnhz_box carton and place it in the target bin.",
+    "ylcnn_box": "Pick up the ylcnn_box carton and place it in the target bin."
+  },
+  "text_template": "A video recorded from a robot's point of view executing the following instruction: {instruction}",
+  "scene_design": {
+    "layout_version": "side_by_side_v3_reachable",
+    "source_slot_ids": [
+      "left",
+      "center",
+      "right"
+    ],
+    "initial_source_slots_xy_m": [
+      [
+        0.17,
+        -0.27
+      ],
+      [
+        0.100251,
+        -0.172352
+      ],
+      [
+        0.030503,
+        -0.074704
+      ]
+    ],
+    "default_position_by_sku_xy_m": {
+      "wtnmc_box": [
+        0.17,
+        -0.27
+      ],
+      "wznnhz_box": [
+        0.100251,
+        -0.172352
+      ],
+      "ylcnn_box": [
+        0.030503,
+        -0.074704
+      ]
+    },
+    "adjacent_center_spacing_m": 0.12,
+    "first_sku_anchor_at_leftmost_slot": true,
+    "minimum_object_footprint_clearance_m": 0.03,
+    "object_sizes_xyz_m": {
+      "wtnmc_box": [
+        0.06,
+        0.04,
+        0.11
+      ],
+      "wznnhz_box": [
+        0.05,
+        0.03,
+        0.09
+      ],
+      "ylcnn_box": [
+        0.06,
+        0.04,
+        0.11
+      ]
+    },
+    "initial_xy_jitter_half_range_m": 0.02,
+    "initial_yaw_rad": 0.0,
+    "placement_goal": "any_collision_free_stable_location_inside_basket",
+    "fixed_placement_region_by_sku": false
+  },
+  "single_dataset": {
+    "train": {
+      "seed": 2026110811,
+      "layout_groups": 20,
+      "expert_episodes_per_collected_sku": 20
+    },
+    "validation": {
+      "seed": 2026110812,
+      "layout_groups": 0,
+      "expert_episodes_per_collected_sku": 0
+    }
+  },
+  "recording": {
+    "base_config": "configs/tcb710_native_smallstep_expert.json",
+    "reference_step_cap_m": 0.0072,
+    "max_tracking_gap_m": 0.025,
+    "source_pose_jitter_m": 0.02,
+    "target_placement_jitter_m": 0.015,
+    "reserve_disk_gib": 16,
+    "workers": 3
+  },
+  "quantity_note": "20 new layouts x 3 targets, ordinary full demonstrations; existing validation and scales frozen",
+  "collection_batch_id": "expand80_b01"
+}

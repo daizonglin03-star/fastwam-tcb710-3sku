@@ -1,0 +1,21 @@
+{
+  "simulation": {
+    "seed": 20261020,
+    "gui": true,
+    "video": true,
+    "max_control_steps": 8000,
+    "max_wall_seconds": 600.0
+  },
+  "task": {
+    "type": "command_sequence",
+    "commands": [
+      {"action": "move_xyz", "xyz": [0.00, -0.25, 1.08], "speed": 0.40, "tolerance_m": 0.015},
+      {"action": "move_delta", "delta_xyz": [0.05, 0.00, 0.00], "speed": 0.30},
+      {"action": "gripper", "state": "open", "steps": 20},
+      {"action": "hold", "steps": 20},
+      {"action": "gripper", "state": "close", "steps": 20},
+      {"action": "move_delta", "delta_xyz": [0.00, 0.00, 0.07], "speed": 0.35}
+    ]
+  },
+  "motion": {"speed_scale": 0.50, "pos_tol": 0.012}
+}

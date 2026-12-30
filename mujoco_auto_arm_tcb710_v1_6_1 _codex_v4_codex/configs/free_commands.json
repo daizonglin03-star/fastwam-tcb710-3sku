@@ -1,0 +1,10 @@
+{
+  "commands": [
+    {"action":"move_xyz","xyz":[0.0,-0.25,1.08],"speed":0.5},
+    {"action":"move_delta","delta_xyz":[0.0,0.0,0.06],"speed":0.3},
+    {"action":"gripper","state":"open","steps":16},
+    {"action":"hold","steps":10},
+    {"action":"gripper","state":"close","steps":25},
+    {"action":"check","condition":"eef_near","xyz":[0.0,-0.25,1.14],"tolerance_m":0.03}
+  ]
+}
